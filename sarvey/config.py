@@ -589,10 +589,10 @@ class Densification(BaseModel, extra="forbid"):
     )
 
     arc_unwrapping_coherence: float = Field(
-        title="Arc unwrapping coherence threshold for densification",
-        description="Set arc unwrapping coherence threshold for densification (if temporal unwrapping is set to True)."
-                    "This parameter is used as a threshold for the posteriori temporal coherence if only spatial"
-                    "unwrapping is applied. ",
+        title="Arc unwrapping coherence or point coherence threshold for densification",
+        description="If temporal unwrapping is set to True, this parameter is used as a threshold on the arcs for"
+                    "unwrapping coherence. If temporal unwrapping is set to False, this parameter is used as a"
+                    "threshold on the points for the posteriori temporal coherence.",
         default=0.5
     )
 
